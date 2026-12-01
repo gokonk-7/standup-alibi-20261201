@@ -25,3 +25,7 @@ OUTPUT_DIR=/tmp/standup-alibi-out python3 main.py
 ```
 
 Python 3, standard library only, no network access.
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
